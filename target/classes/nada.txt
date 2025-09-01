@@ -1,0 +1,30 @@
+-- src/main/resources/data.sql - VERSÃO CORRIGIDA
+-- Dados iniciais para CORETO
+
+-- Usuários de exemplo  
+INSERT INTO usuario (email, nome, tipo, created_at) VALUES 
+('resolvedor@startup.com', 'João Startup', 'RESOLVEDOR', NOW()),
+('organizador@empresa.com', 'Maria Empresa', 'ORGANIZADOR', NOW()),  
+('talento@dev.com', 'Ana Desenvolvedora', 'TALENTO', NOW());
+
+-- Tokens básicos
+INSERT INTO token (nome, categoria, peso) VALUES 
+('ia', 'TECNOLOGIA', 1.5),
+('inteligencia artificial', 'TECNOLOGIA', 1.5), 
+('blockchain', 'TECNOLOGIA', 1.2),
+('mobile', 'TECNOLOGIA', 1.3),
+('desenvolvimento', 'SKILL', 1.0),
+('saude', 'AREA', 1.3),
+('educacao', 'AREA', 1.1),
+('inovacao', 'SKILL', 1.4),
+('governo', 'AREA', 1.2),
+('digital', 'TECNOLOGIA', 1.1);
+
+-- Relacionar usuários com tokens (sem ON CONFLICT)
+INSERT INTO usuario_token (usuario_id, token_id, relevancia) VALUES 
+(1, 1, 1.5),
+(1, 5, 1.2), 
+(1, 3, 1.3),
+(3, 5, 1.5),
+(3, 1, 1.3),
+(3, 4, 1.2);

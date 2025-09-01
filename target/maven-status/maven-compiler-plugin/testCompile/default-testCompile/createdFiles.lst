@@ -1,0 +1,7 @@
+br/gov/emprel/coreto/controller/OportunidadeRepositoryTest.class
+br/gov/emprel/coreto/service/NormalizacaoServiceTest.class
+br/gov/emprel/coreto/CoretoApplicationTest.class
+br/gov/emprel/coreto/service/TokenizacaoServiceTest.class
+br/gov/emprel/coreto/service/MatchmakingServiceTest.class
+br/gov/emprel/coreto/service/JwtServiceTest.class
+br/gov/emprel/coreto/service/ProcessamentoOportunidadeServiceTest.class
